@@ -2,7 +2,7 @@
 
 ## Descripcion 
 
-Este es un proyecto donde se estaran guardando los codigos realizados en php sobre una calculadora de conversion de monedas de dolares y euros a quetzales y viceversa 
+Este es un proyecto donde se estaran guardando los codigos realizados en php sobre una pagina web que incluye una imagen
 
 ## Prerrequisitos 
 
